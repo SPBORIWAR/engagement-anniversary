@@ -498,25 +498,22 @@ button:hover{
 
 
 
-.gallery-grid{
+/* =========================
+       RESPONSIVE GALLERY
+========================= */
 
+
+.gallery-grid{
 
     width:100%;
 
-
-    max-width:1100px;
-
+    max-width:1200px;
 
     display:grid;
 
-
-    grid-template-columns:
-
-    repeat(auto-fit,minmax(220px,1fr));
-
+    grid-template-columns:repeat(3,1fr);
 
     gap:25px;
-
 
 }
 
@@ -524,17 +521,14 @@ button:hover{
 
 .photo-card{
 
-
     overflow:hidden;
-
 
     border-radius:20px;
 
+    background:rgba(0,0,0,0.3);
 
     box-shadow:
-
     0 0 30px rgba(255,255,255,.2);
-
 
 }
 
@@ -542,18 +536,17 @@ button:hover{
 
 .photo-card img{
 
-
     width:100%;
 
-
-    height:280px;
-
+    height:450px;
 
     object-fit:cover;
 
+    object-position:center;
+
+    border-radius:20px;
 
     transition:.6s;
-
 
 }
 
@@ -561,8 +554,67 @@ button:hover{
 
 .photo-card:hover img{
 
+    transform:scale(1.08);
 
-    transform:scale(1.15);
+}
+
+
+
+
+
+/* =========================
+       TABLET VIEW
+========================= */
+
+
+@media(max-width:900px){
+
+
+    .gallery-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:20px;
+
+    }
+
+
+    .photo-card img{
+
+        height:400px;
+
+    }
+
+
+}
+
+
+
+
+
+/* =========================
+       MOBILE VIEW
+========================= */
+
+
+@media(max-width:600px){
+
+
+    .gallery-grid{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+    }
+
+
+
+    .photo-card img{
+
+        height:450px;
+
+    }
 
 
 }
