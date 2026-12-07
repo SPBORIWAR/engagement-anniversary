@@ -17,7 +17,6 @@ html{
 }
 
 
-
 body{
 
     font-family:'Tiro Devanagari Marathi','Poppins',sans-serif;
@@ -54,9 +53,7 @@ body{
 
 
 
-
 .glass{
-
 
     width:90%;
 
@@ -83,7 +80,6 @@ body{
 
     text-align:center;
 
-
 }
 
 
@@ -95,7 +91,6 @@ h1{
 }
 
 
-
 h2{
 
     font-size:clamp(28px,5vw,45px);
@@ -103,7 +98,6 @@ h2{
     margin-bottom:30px;
 
 }
-
 
 
 p{
@@ -128,14 +122,19 @@ p{
 .hero{
 
 
-    height:100vh;
+    min-height:100vh;
+
 
     background-image:url("../images/background.jpg");
 
 
     background-size:cover;
 
-    background-position:center;
+
+    background-position:center center;
+
+
+    background-repeat:no-repeat;
 
 
     display:flex;
@@ -147,14 +146,11 @@ p{
 
     position:relative;
 
-
 }
 
 
 
-
 .overlay{
-
 
     position:absolute;
 
@@ -167,14 +163,11 @@ p{
 
     rgba(0,0,0,.45),
 
-    rgba(0,0,0,.8)
+    rgba(0,0,0,.85)
 
     );
 
-
 }
-
-
 
 
 
@@ -183,21 +176,23 @@ p{
 
     position:relative;
 
+
     text-align:center;
 
 
     z-index:2;
 
 
-    padding:20px;
+    width:100%;
 
+
+    padding:20px;
 
 }
 
 
 
 .hero h3{
-
 
     font-size:25px;
 
@@ -218,16 +213,13 @@ p{
 
     animation:title 3s infinite alternate;
 
-
 }
 
 
 
 .hero p{
 
-
     font-size:22px;
-
 
 }
 
@@ -245,17 +237,13 @@ p{
     font-weight:bold;
 
 
-    color:#fff;
-
-
 }
+
 
 
 .names span{
 
-
     color:#ff1744;
-
 
 }
 
@@ -275,6 +263,7 @@ p{
 
 
 
+
 /* =========================
       RING ANIMATION
 ========================= */
@@ -283,7 +272,7 @@ p{
 .ring{
 
 
-    font-size:90px;
+    font-size:85px;
 
 
     animation:ringMove 3s infinite;
@@ -296,28 +285,29 @@ p{
 @keyframes ringMove{
 
 
-    0%{
+    0%,100%{
 
-        transform:translateY(0);
+        transform:
+
+        translateY(0)
+
+        rotate(0deg);
 
     }
 
 
     50%{
 
-        transform:translateY(-20px) rotate(10deg);
+        transform:
+
+        translateY(-8px)
+
+        rotate(5deg);
 
     }
-
-
-    100%{
-
-        transform:translateY(0);
-
-    }
-
 
 }
+
 
 
 
@@ -338,7 +328,6 @@ p{
         text-shadow:0 0 40px white;
 
     }
-
 
 }
 
@@ -365,7 +354,6 @@ p{
     }
 
 }
-
 
 
 
@@ -429,9 +417,7 @@ button{
 
 button:hover{
 
-
     transform:scale(1.1);
-
 
 }
 
@@ -469,8 +455,6 @@ button:hover{
 
 
 
-
-
 /* =========================
        GALLERY
 ========================= */
@@ -498,20 +482,20 @@ button:hover{
 
 
 
-/* =========================
-       RESPONSIVE GALLERY
-========================= */
-
-
 .gallery-grid{
+
 
     width:100%;
 
+
     max-width:1200px;
+
 
     display:grid;
 
+
     grid-template-columns:repeat(3,1fr);
+
 
     gap:25px;
 
@@ -521,13 +505,18 @@ button:hover{
 
 .photo-card{
 
+
     overflow:hidden;
+
 
     border-radius:20px;
 
-    background:rgba(0,0,0,0.3);
+
+    background:rgba(0,0,0,.3);
+
 
     box-shadow:
+
     0 0 30px rgba(255,255,255,.2);
 
 }
@@ -536,15 +525,21 @@ button:hover{
 
 .photo-card img{
 
+
     width:100%;
+
 
     height:450px;
 
+
     object-fit:cover;
+
 
     object-position:center;
 
+
     border-radius:20px;
+
 
     transition:.6s;
 
@@ -557,69 +552,6 @@ button:hover{
     transform:scale(1.08);
 
 }
-
-
-
-
-
-/* =========================
-       TABLET VIEW
-========================= */
-
-
-@media(max-width:900px){
-
-
-    .gallery-grid{
-
-        grid-template-columns:repeat(2,1fr);
-
-        gap:20px;
-
-    }
-
-
-    .photo-card img{
-
-        height:400px;
-
-    }
-
-
-}
-
-
-
-
-
-/* =========================
-       MOBILE VIEW
-========================= */
-
-
-@media(max-width:600px){
-
-
-    .gallery-grid{
-
-        grid-template-columns:1fr;
-
-        gap:20px;
-
-    }
-
-
-
-    .photo-card img{
-
-        height:450px;
-
-    }
-
-
-}
-
-
 
 
 
@@ -655,8 +587,6 @@ button:hover{
 
 
 
-
-
 /* =========================
        SURPRISE
 ========================= */
@@ -677,9 +607,7 @@ button:hover{
 
     );
 
-
 }
-
 
 
 
@@ -694,8 +622,8 @@ button:hover{
 
     animation:fade 2s;
 
-
 }
+
 
 
 
@@ -724,9 +652,7 @@ button:hover{
 
     z-index:999;
 
-
 }
-
 
 
 
@@ -745,9 +671,7 @@ button:hover{
 
         opacity:0;
 
-
     }
-
 
 }
 
@@ -779,6 +703,35 @@ button:hover{
 
     pointer-events:none;
 
+}
+
+
+
+
+
+
+
+/* =========================
+       TABLET
+========================= */
+
+
+@media(max-width:900px){
+
+
+    .gallery-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+    .photo-card img{
+
+        height:420px;
+
+    }
+
 
 }
 
@@ -788,20 +741,37 @@ button:hover{
 
 
 
-
 /* =========================
-       MOBILE RESPONSIVE
+       MOBILE
 ========================= */
 
 
 @media(max-width:600px){
 
 
+    .hero{
+
+
+        background-size:auto 100vh;
+
+
+        background-position:center;
+
+    }
+
+
 
     .glass{
 
-
         padding:25px;
+
+    }
+
+
+
+    .ring{
+
+        font-size:55px;
 
     }
 
@@ -810,6 +780,14 @@ button:hover{
     .names{
 
         font-size:32px;
+
+    }
+
+
+
+    .hero h3{
+
+        font-size:18px;
 
     }
 
@@ -831,9 +809,11 @@ button:hover{
 
 
 
-    .ring{
+    .gallery-grid{
 
-        font-size:65px;
+        grid-template-columns:1fr;
+
+        gap:20px;
 
     }
 
@@ -841,24 +821,9 @@ button:hover{
 
     .photo-card img{
 
-    width:100%;
+        height:450px;
 
-    height:450px;
-
-    object-fit:cover;
-
-    object-position:center;
-
-    border-radius:20px;
-
-    transition:.6s;
-
-}
-
-
-.portrait{
-    object-position:top;
-}
+    }
 
 
 
@@ -869,7 +834,6 @@ button:hover{
         padding:12px 25px;
 
     }
-
 
 
 }
