@@ -789,9 +789,17 @@ button:hover{
 
     .photo-card img{
 
-        height:220px;
+    width:100%;
 
-    }
+    aspect-ratio:3/4;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:.6s;
+
+}
 
 
 
