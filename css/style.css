@@ -791,14 +791,21 @@ button:hover{
 
     width:100%;
 
-    aspect-ratio:3/4;
+    height:450px;
 
     object-fit:cover;
+
+    object-position:center;
 
     border-radius:20px;
 
     transition:.6s;
 
+}
+
+
+.portrait{
+    object-position:top;
 }
 
 
